@@ -1,0 +1,21 @@
+{
+  "name": "emr-ausschreibungen",
+  "displayName": "EMR Ausschreibungen",
+  "version": "0.9.0",
+  "description": "Ausschreibungen für Gebäudereinigungen verstehen und vorbereiten, nach EMR-Standard: Frist, Zuschlags- und K.O.-Kriterien in einfacher Sprache, Formulare in wenige Fragen übersetzen und ausfüllen, Besichtigung, Übergabe an die EMR Angebotserstellung, Abgabe prüfen.",
+  "author": {
+    "name": "EMR Unternehmensberatung GmbH",
+    "url": "https://www.emr-unternehmensberatung.de"
+  },
+  "homepage": "https://www.emr-unternehmensberatung.de",
+  "repository": "https://github.com/EMR-Unternehmensberatung-GmbH/emr-unternehmensberatung-gmbh-emr-ausschreibungen-plugin",
+  "license": "LicenseRef-EMR-Proprietary",
+  "keywords": [
+    "gebäudereinigung",
+    "ausschreibung",
+    "vergabe",
+    "emr"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://emr-angebot-kunden-299561094949.europe-west3.run.app/datenschutz"
+}
